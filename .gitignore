@@ -1,0 +1,14 @@
+# Node/Next
+frontend-nextjs/node_modules/
+frontend-nextjs/.next/
+frontend-nextjs/.env*
+# Java
+backend-microservices/**/target/
+backend-microservices/**/.idea/
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
+# Docker
+*.env
+.env
