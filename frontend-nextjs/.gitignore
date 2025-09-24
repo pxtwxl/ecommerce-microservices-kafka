@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Next.js
+.next/
+out/
+.next/cache/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Testing/coverage
+coverage/
+jest.cache/
+*.lcov
+
+# Build artifacts
+dist/
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+*.swp
+*.swo
